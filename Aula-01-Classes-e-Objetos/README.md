@@ -30,12 +30,16 @@ Também foram criados métodos para representar comportamentos da caneta:
 
 No arquivo `index.php`, foram instanciados objetos da classe `Caneta` para praticar a criação e manipulação de objetos.
 
-## 📂 Arquivos
+## 📂 Organização da aula
 
-| Arquivo | Descrição |
-|---|---|
-| `caneta.php` | Declaração da classe Caneta, seus atributos e métodos. |
-| `index.php` | Criação dos objetos e execução dos métodos. |
+### exemplos/
+Contém os códigos desenvolvidos durante a explicação da aula.
+
+- `caneta.php`: declaração da classe Caneta, seus atributos e métodos.
+- `index.php`: criação dos objetos e utilização dos métodos.
+
+### exercicios/
+Pasta destinada às atividades práticas propostas durante a aula.
 
 ## Objetivo
 
