@@ -1,5 +1,5 @@
 <?php
-
+//Reutilizando o código da primeira classe feita para usar com modificadores de acesso
 class Caneta
 {
     public $modelo;
