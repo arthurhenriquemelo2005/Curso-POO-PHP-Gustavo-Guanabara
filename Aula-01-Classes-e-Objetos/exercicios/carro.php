@@ -13,7 +13,7 @@
         
 
         function Buzinar() {
-            if($this -> buzina == true){
+            if($this -> buzina == true and $this -> ligado == true){
                 echo "Buzinando";
             }
         }
