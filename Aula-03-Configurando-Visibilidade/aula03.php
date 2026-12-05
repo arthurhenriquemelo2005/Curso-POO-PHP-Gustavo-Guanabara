@@ -19,10 +19,11 @@ class Caneta
         }
     }
 
-    private  function tampar()
+    public  function tampar()
     {
         $this->tampada = true;
-    }
+        echo "Destampei <br>";
+    }   
 
     private function destampar()
     {
