@@ -12,7 +12,9 @@
             $c1 = new Caneta();
             $c1 -> setModelo("Fabre Castel");
             $c1 -> setPonta(1.5);
-            print_r($c1);
+            
+            echo "Eu tenho uma caneta do modelo {$c1->getmodelo()} de ponta {$c1-> getPonta()}";
+            #print_r($c1);
         
         ?>
     </pre>
